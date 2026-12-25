@@ -1,0 +1,275 @@
+
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #111a30;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #55d6be;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #55d6be;
+}
+
+/* Home section */
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 7vw, 60px);
+    margin: 10px;
+}
+
+.hero h1 span {
+    color: #55d6be;
+}
+
+.hero p {
+    color: #c4cadd;
+    max-width: 650px;
+    margin: 10px;
+}
+
+.tag {
+    color: #55d6be;
+    letter-spacing: 3px;
+}
+
+/* Sections */
+section {
+    padding: 65px 9%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #55d6be;
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+    color: #c4cadd;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.card {
+    background: #151f38;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #263653;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #55d6be;
+}
+
+.card h3 {
+    color: #55d6be;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c4cadd;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background: #55d6be;
+    color: #07111d;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+.btn.secondary {
+    background: transparent;
+    color: #55d6be;
+    border: 1px solid #55d6be;
+}
+
+/* Biodata and Resume */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #151f38;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.container h1 {
+    text-align: center;
+    color: #55d6be;
+}
+
+.container h2 {
+    color: #55d6be;
+    border-bottom: 1px solid #34435e;
+    padding-bottom: 8px;
+    margin-top: 28px;
+}
+
+.container p,
+.container li {
+    color: #d0d6e5;
+}
+
+.container ul {
+    padding-left: 22px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #c4cadd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 12px 8px;
+    border-bottom: 1px solid #34435e;
+    overflow-wrap: anywhere;
+}
+
+td:first-child {
+    font-weight: bold;
+    width: 38%;
+    color: #55d6be;
+}
+
+/* QR Code */
+.qr {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    width: 180px;
+    height: 180px;
+    margin: 20px auto;
+}
+
+/* Links */
+a {
+    overflow-wrap: anywhere;
+}
+
+/* Footer */
+footer {
+    background: #111a30;
+    text-align: center;
+    padding: 22px;
+    color: #aaaaaa;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    .container {
+        padding: 20px;
+    }
+}
+
+/* Print biodata and resume */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .container {
+        background: white;
+        color: black;
+        margin: 0;
+    }
+
+    .container h1,
+    .container h2,
+    td:first-child {
+        color: #087d70;
+    }
+
+    .container p,
+    .container li,
+    .subtitle {
+        color: black;
+    }
+
+    .btn {
+        display: none;
+    }
+}
